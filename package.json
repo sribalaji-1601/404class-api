@@ -1,0 +1,17 @@
+{
+  "name": "404class-scraper",
+  "version": "1.0.0",
+  "description": "High-performance ASP.NET WebForms student portal scraper",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.15.2",
+    "axios-cookiejar-support": "^5.0.5",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "tough-cookie": "^5.1.2"
+  }
+}
